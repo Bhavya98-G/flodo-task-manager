@@ -1,0 +1,11 @@
+{
+    "name": "Flodo - Task Manager",
+    "short_name": "Flodo",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#0f0f23",
+    "theme_color": "#6C63FF",
+    "description": "A professional task management application with blocked-by relationships",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false
+}
